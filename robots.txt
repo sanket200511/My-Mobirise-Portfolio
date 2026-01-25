@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sanket200511.github.io/My-Mobirise-Portfolio/sitemap.xml
